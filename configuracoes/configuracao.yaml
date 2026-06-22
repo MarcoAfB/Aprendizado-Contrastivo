@@ -1,0 +1,32 @@
+
+diretorioDados: "./cifar10/train"
+diretorioTreino: "./cifar10/train"
+diretorioTeste: "./cifar10/test"
+
+pastaBaseSaidas: "./saidas"
+
+
+arquitetura: "resnet18_pretrained"
+usarPesosPreTreinados: true
+tamanhoImagem: 32
+dimensaoProjecao: 128
+
+epocas: 50
+tamanhoLote: 256
+taxaAprendizado: 0.001
+temperatura: 0.5
+tamanhoSubconjunto: null
+fracaoValidacao: 0.15
+semente: 42
+caminhoSalvar: "pontoControle.pth"
+trabalhadores: 2
+pacienciaEarlyStop: 3
+usarCifarNativo: false
+
+epocasAvaliacao: 15
+taxaAprendizadoAvaliacao: 0.001
+pontoControle: "pontoControle.pth"
+
+perplexidade: 30
+iteracoesMaximas: 1000
+exibirGrafico: false
